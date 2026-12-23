@@ -4,7 +4,7 @@ How to move code that uses seneca-promisify on Seneca 3 to Seneca 4,
 where `message`, `post`, `prepare`, `destroy` and promise returning
 `ready`, `close` and `prior` are part of the core. The general Seneca
 migration steps are in the
-[Seneca 4 migration guide](https://github.com/senecajs/seneca/blob/master/docs/how-to/migrate-from-seneca-3.md).
+[Seneca 4 migration guide](https://github.com/senecajs/seneca/blob/main/docs/how-to/migrate-from-seneca-3.md).
 
 ## 1. Upgrade Seneca
 

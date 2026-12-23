@@ -74,7 +74,7 @@ itself before it became part of Seneca 4. See
 
 * Questions and bug reports: [GitHub issues](https://github.com/senecajs/seneca-promisify/issues).
 * Seneca documentation: [senecajs.org](https://senecajs.org) and the
-  [Seneca 4 documentation](https://github.com/senecajs/seneca/blob/master/docs/README.md).
+  [Seneca 4 documentation](https://github.com/senecajs/seneca/blob/main/docs/README.md).
 * Commercial support: [Voxgig](https://www.voxgig.com).
 
 ## API
